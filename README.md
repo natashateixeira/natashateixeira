@@ -5,7 +5,7 @@
 <img src= "https://readme-typing-svg.demolab.com?font=Jost&size=19&duration=4000&pause=900&color=C9A3E6&center=true&vCenter=true&width=900&height=30&lines=Hello%2C+I'm+Natasha!;" alt = "Typing SVG"/>
 </div>
 <div align="center">
-  <em>✨ Estudante do 7º período de Sistemas de Informação ✨</em><br>
+  <em>✨ Estudante do 8º período de Sistemas de Informação ✨</em><br>
   <em>✨ Front-end e UX/UI ✨</em><br>
   <em>✨ Amante de gatos e games ✨</em>
 </div><br>
